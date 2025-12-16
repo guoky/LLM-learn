@@ -1,0 +1,75 @@
+.
+├── 01-deep-learning-basics
+│   ├── code
+│   ├── notebooks
+│   ├── projects
+│   └── README.md
+├── 02-transformer-attention
+│   ├── code
+│   ├── papers
+│   ├── projects
+│   └── README.md
+├── 03-contrastive-multimodal
+│   ├── code
+│   ├── papers
+│   ├── projects
+│   └── README.md
+├── 04-multimodal-models
+│   ├── code
+│   ├── papers
+│   ├── projects
+│   └── README.md
+├── 05-llm-instruction-tuning
+│   ├── code
+│   ├── data
+│   ├── models
+│   ├── papers
+│   └── README.md
+├── 06-vision-language-models
+│   ├── code
+│   ├── papers
+│   ├── projects
+│   └── README.md
+├── 07-vector-db-rag
+│   ├── code
+│   ├── projects
+│   └── README.md
+├── 08-multimodal-rag-project
+│   ├── data
+│   ├── docker
+│   ├── docs
+│   ├── frontend
+│   ├── README.md
+│   ├── requirements.txt
+│   ├── src
+│   └── tests
+├── 09-model-deployment
+│   ├── code
+│   ├── configs
+│   └── README.md
+├── 10-fullstack-integration
+│   ├── code
+│   ├── projects
+│   └── README.md
+├── 11-evaluation-experiment
+│   ├── code
+│   ├── data
+│   ├── README.md
+│   └── reports
+├── 12-performance-optimization
+│   ├── code
+│   ├── README.md
+│   └── reports
+├── 13-frontier-research
+│   ├── papers
+│   ├── README.md
+│   └── reproduction
+├── 14-presentation
+│   ├── demo_video
+│   ├── README.md
+│   └── slides
+├── directory_structure.txt
+├── plan.md
+└── tapd.md
+
+54 directories, 18 files

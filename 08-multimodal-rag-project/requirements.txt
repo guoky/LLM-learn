@@ -1,0 +1,60 @@
+# 核心依赖
+torch>=2.0.0
+transformers>=4.35.0
+sentence-transformers>=2.2.2
+
+# LLM推理
+vllm>=0.2.0
+accelerate>=0.24.0
+
+# 向量数据库
+pymilvus>=2.3.0
+# qdrant-client>=1.6.0
+
+# 数据处理
+pandas>=2.0.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# PDF处理
+PyPDF2>=3.0.0
+pdfplumber>=0.10.0
+# pdf2image>=1.16.0
+
+# OCR
+paddleocr>=2.7.0
+# easyocr>=1.7.0
+
+# 表格处理
+# camelot-py>=0.11.0
+openpyxl>=3.1.0
+
+# Web框架
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.4.0
+
+# 前端
+streamlit>=1.28.0
+gradio>=4.0.0
+
+# LangChain生态
+langchain>=0.1.0
+langchain-community>=0.0.10
+# llama-index>=0.9.0
+
+# 工具库
+requests>=2.31.0
+python-dotenv>=1.0.0
+loguru>=0.7.0
+tqdm>=4.66.0
+pyyaml>=6.0.0
+
+# 测试
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+
+# 部署
+redis>=5.0.0
+celery>=5.3.0
+
